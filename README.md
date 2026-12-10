@@ -3,15 +3,9 @@
 Responsive static website for Loan + Insurance enquiry assistance. Designed for GitHub Pages.
 
 ## WhatsApp number — important
-The website does **not** use your personal number. The WhatsApp destination is intentionally left as a placeholder in `config.js`.
+The enquiry WhatsApp destination is configured to the business contact number supplied for Devansh Financial Services.
 
-Open `config.js` and replace:
-```js
-whatsappNumber: "91XXXXXXXXXX"
-```
-with your separate BUSINESS WhatsApp number, digits only, including country code. Example format: `91` + 10-digit business number. Do not add `+`, spaces or hyphens.
-
-Until you replace the placeholder, the form will show a clear setup message and will not send an enquiry to any number.
+Current WhatsApp destination: `919050130594` (the supplied 9050130594 number). If this is not your WhatsApp-enabled business number, change it in `config.js` before publishing.
 
 Optional: update `businessEmail` and `businessPhone` in the same file and replace contact placeholders in `contact.html`, `privacy.html`, and `terms.html`.
 
@@ -41,7 +35,9 @@ Optional: update `businessEmail` and `businessPhone` in the same file and replac
 - [ ] Add only truthful business identity and contact details.
 
 ## Included files
-- `index.html` — homepage, loan/insurance services, enquiry form
+- `index.html` — homepage, loan/insurance services, Devansh Financial Services advisor section, enquiry form
+- `assets/devansh-logo.png` — Devansh Financial Services logo
+- `assets/deepak-sharma.png` — supplied advisor portrait
 - `styles.css` — responsive design
 - `script.js` — mobile navigation, form validation and WhatsApp handoff
 - `config.js` — business contact configuration
