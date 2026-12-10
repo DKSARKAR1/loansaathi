@@ -1,0 +1,15 @@
+LoanSaathi website image upload files
+
+Upload these two files into the existing GitHub repository folder named `assets`:
+- devansh-logo.png
+- deepak-sharma.png
+
+Keep the filenames exactly as written. The website HTML already refers to:
+assets/devansh-logo.png
+assets/deepak-sharma.png
+
+On GitHub:
+1. Open repository dksarkar1/loansaathi.
+2. Open the `assets` folder.
+3. Choose Add file > Upload files.
+4. Upload both PNG files and commit the changes to the default branch.
